@@ -1,0 +1,5 @@
+venv
+.env
+services/authentication/.env_authentication
+__pycache__
+*.pyc
